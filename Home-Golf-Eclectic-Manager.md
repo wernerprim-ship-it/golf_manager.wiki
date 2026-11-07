@@ -25,7 +25,7 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
   1. Excel import
   2. Nach der Übernahme die überflüssigen Spalten löschen.
   3. Die roten Angaben einfügen. Die Spaltennamen müssen passen.
-  4. Neue Spalte: Datum, Nine einfügen.
+  4. Neue Spalte: **Datum, Nine** einfügen.
   5. Wichtig. Die Spielernamen dürfen keine , (KOMMA)  enthalten.
    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
   6. Datei als csv abspeichern.
@@ -34,7 +34,7 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
 
 <h3>  Import Turnierergebnis als csv-Datei.## Import Turnierergebnis als csv-Datei. </h3>
 
-Datum	Spieler	HCP	Nine	L1	L2	L3	L4	L5	L6	L7	L8	L9		
+**Datum	Spieler	HCP	Nine	L1	L2	L3	L4	L5	L6	L7	L8	L9		**
 
 Spalte für Nine kann enthalten.<br>
 1. back oder front
