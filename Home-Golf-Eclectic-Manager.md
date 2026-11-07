@@ -1,8 +1,6 @@
 
  <h2>  Eclectic </h2>
 
-
-
 Bei einem Eclectic werden mehrere Zählspiel-Runden gemeinsam ausgewertet und das jeweils beste Ergebnis des Spielers gewertet.
 
 Ein Eclectic ist ein beliebtes Zählspiel, das in einem bestimmten Zeitraum über eine festgelegte Runde auf einem Platz gespielt wird. 
@@ -22,7 +20,7 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
 
 <h2>Datenschnittstelle </h2>
 
-<h3>Umwandeln der PDF-Ergebnisliste<h3>
+<h3>Umwandeln der PDF-Ergebnisliste</h3>
 
 1. Excel import
 2. Nach der Übernahme die überflüssigen Spalten löschen.
