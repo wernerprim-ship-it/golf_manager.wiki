@@ -32,7 +32,9 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
   7. Per Import einlesen.
   8. Fertig
 
-### Import Turnierergebnis als csv-Datei.## Import Turnierergebnis als csv-Datei###
+### Import Turnierergebnis als csv-Datei.## 
+
+Import Turnierergebnis als csv-Datei
 
 Datum	Spieler	HCP	Nine	L1	L2	L3	L4	L5	L6	L7	L8	L9	
 
@@ -43,7 +45,7 @@ Spalte für **Nine** kann enthalten.<br>
 Spalte **Spieler** <br>
 Dürfen keine Kommas enthalten.  b.B.  Prim,Werner   richtig:  Prim Werner
 <br>
-Beispiel
+Beispiel <br>
 **ersten Neun**
 <br>
 Datum;Spieler;Nine;HCP;L1;L2;L3;L4;L5;L6;L7;L8;L9;<br>
