@@ -1,5 +1,4 @@
-
- <h2>  Eclectic </h2>
+## Eclectic
 
 Bei einem Eclectic werden mehrere Zählspiel-Runden gemeinsam ausgewertet und das jeweils beste Ergebnis des Spielers gewertet.
 
@@ -12,25 +11,27 @@ Innerhalb einer bestimmten Frist (z.B. Mai bis September) spielen die Golfer ein
 Bei der ersten Runde wird das Ergebnis an allen 18 Löchern auf der Scorekarte notiert. Auf späteren Runden müssen nur noch die Ergebnisse notiert werden,  bei denen der Spieler ein besseres Ergebnis erzielen kann, als er es zuvor bereits erreicht hat. 
 Jede Runde muss dennoch in der vorgegebenen Reihenfolge gespielt werden.
 
-Handicap-Relevanz
+### Handicap-Relevanz
 
 
 Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform nicht unbedingt an jeder Bahn eingelocht werden muss. Das Ergebnis eines Eclectics kann jedoch auch auf Basis verschiedener handicaprelevanter Turnier-Runden als bloße „Zusatzwertung“ zu einer Serie anderer Turniere berechnet werden. Dann bleiben diese einzelnen Turnier-Runden handicaprelevant.
 
 
-<h2>Datenschnittstelle </h2>
+ ## Datenschnittstelle  
 
-<h3>Umwandeln der PDF-Ergebnisliste</h3>
-
-  1. Excel import
-  2. Nach der Übernahme die überflüssigen Spalten löschen.
-  3. Die roten Angaben einfügen. Die Spaltennamen müssen passen.
-  4. Neue Spalte: **Datum, Nine** einfügen.
-  5. Wichtig. Die Spielernamen dürfen keine , (KOMMA)  enthalten.
-   <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
-  6. Datei als csv abspeichern.
-  7. Per Import einlesen.
-  8. Fertig
+ ### Umwandeln der PDF-Ergebnisliste 
+*  Excel öffnen
+** falls im Menüband der Eintrag _**Daten**_ fehlt , Menüband anpassen.
+*  Excel import via **Daten**
+*  Nach der Übernahme die überflüssigen Spalten löschen.
+*  Die neuen Spalten **Datum** , **Nine**  einfügen.<br>
+   Die Spaltennamen müssen passen. Die Reihenfolge der Spalten ist egal.
+*  Neue Spalte: **Datum, Nine** einfügen.
+*  Wichtig. Die Spielernamen dürfen keine , (KOMMA)  enthalten.
+*    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
+*  Datei als csv abspeichern.
+*  Per Import einlesen.
+*  Fertig
 
 ### Import Turnierergebnis als csv-Datei.## 
 
