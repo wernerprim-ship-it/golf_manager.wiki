@@ -30,7 +30,7 @@ Wichtig zur konkreten Berechnung der Ergebnisse
 *  Nach der Übernahme die überflüssigen Spalten löschen.
 *  Neue Spalten Datum, Nine einfügen
   ** Die Reihenfolge der Spalten ist egal
-*  **Datum** Spieltag im Format TT,MM.JJJJ.  Z,B. 12.4.2026
+*  **Datum** Spieltag im Format TT.MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
 *  Wichtig. Die Spielernamen dürfen keine , **(KOMMA)**  enthalten.
 *    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
@@ -44,7 +44,6 @@ Import Turnierergebnis als csv-Datei
 
 Datum	Spieler	HCP	Nine	L1	L2	L3	L4	L5	L6	L7	L8	L9	
 
-***
 
 Spalte für **Nine** kann enthalten.<br>
 1. back oder front
