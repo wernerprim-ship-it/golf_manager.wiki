@@ -6,7 +6,6 @@ Ein Eclectic ist ein beliebtes Zählspiel, das in einem bestimmten Zeitraum übe
 Unterschieden werden kann eine lochweise oder eine rundenweise Wertung der gespielten Runden. Nach mehreren möglichen Runden fließt nur das jeweils beste Ergebnis eines Spielers in seine Wertung ein.
 
 
-
 Innerhalb einer bestimmten Frist (z.B. Mai bis September) spielen die Golfer eine begrenzte oder unbegrenzte Anzahl von Runden. Für das End-Ergebnis werden die jeweils besten Scores addiert, die der Spieler auf einem bestimmten Loch erzielt hat. 
 Bei der ersten Runde wird das Ergebnis an allen 18 Löchern auf der Scorekarte notiert. Auf späteren Runden müssen nur noch die Ergebnisse notiert werden,  bei denen der Spieler ein besseres Ergebnis erzielen kann, als er es zuvor bereits erreicht hat. 
 Jede Runde muss dennoch in der vorgegebenen Reihenfolge gespielt werden.
@@ -33,7 +32,7 @@ Wichtig zur Berechnung der Ergebnisse
 
 *  **Datum** Spieltag im Format TT.MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
-*  Wichtig. Die Spielernamen dürfen keine** (,  KOMMA)** enthalten.
+*  Wichtig. Die Spielernamen dürfen keine (,  KOMMA) enthalten.
 
 *    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
 *  Datei als csv abspeichern.
