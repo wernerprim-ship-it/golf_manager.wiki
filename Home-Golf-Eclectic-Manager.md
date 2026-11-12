@@ -16,6 +16,10 @@ Jede Runde muss dennoch in der vorgegebenen Reihenfolge gespielt werden.
 
 Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform nicht unbedingt an jeder Bahn eingelocht werden muss. Das Ergebnis eines Eclectics kann jedoch auch auf Basis verschiedener handicaprelevanter Turnier-Runden als bloße „Zusatzwertung“ zu einer Serie anderer Turniere berechnet werden. Dann bleiben diese einzelnen Turnier-Runden handicaprelevant.
 
+## Platzlayout
+
+Wichtig zur konkreten Berechnung der Ergebnisse
+
 
  ## Datenschnittstelle  
 
@@ -24,15 +28,15 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
 ** falls im Menüband der Eintrag _**Daten**_ fehlt , Menüband anpassen.
 *  Excel import via **Daten**
 *  Nach der Übernahme die überflüssigen Spalten löschen.
-*  Neue Spalten Datum, Nine einfügen.<br>
-   Die Reihenfolge der Spalten ist egal.
-*  **Datum** Spieltag
+*  Neue Spalten Datum, Nine einfügen
+  ** Die Reihenfolge der Spalten ist egal
+*  **Datum** Spieltag im Format TT,MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
 *  Wichtig. Die Spielernamen dürfen keine , **(KOMMA)**  enthalten.
 *    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
 *  Datei als csv abspeichern.
-*  Per Import einlesen.
-*  Fertig
+*  Per CSV Ergebnisliste  einlesen.
+*  kontrollieren
 
 ##  Import Turnierergebnis  
 
