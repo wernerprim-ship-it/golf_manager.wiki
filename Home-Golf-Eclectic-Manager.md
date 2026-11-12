@@ -18,7 +18,7 @@ Ein Eclectic als Hauptwertung ist nicht handicaprelevant, da bei der Spielform n
 
 ## Platzlayout
 
-Wichtig zur konkreten Berechnung der Ergebnisse
+Wichtig zur Berechnung der Ergebnisse
 
 
  ## Datenschnittstelle  
@@ -49,14 +49,15 @@ Spalte für **Nine** kann enthalten.<br>
 1. back oder front
 2. backline oder frontline
 
-Spalte **Spieler** <br>
+* Spalte **Spieler** 
 Dürfen keine Kommas enthalten.  b.B.  Prim,Werner   richtig:  Prim Werner
-<br>
+
 
 ### ersten Neun 
 Datum;Spieler;Nine;HCP;L1;L2;L3;L4;L5;L6;L7;L8;L9;<br>
 
 01.10.2026;Muster Max;front;14,1;4;4;5;4;8;3;6;2;4;<br>
+
  ### zweiten Neun   
 Datum;Spieler;Line;HCP;L10;L11;L12;L13;L14;L15;L16;L17;L18<br>
 28.10.2026;Muster Max;back;14,1;6;4;4;3;4;5;5;4;4
