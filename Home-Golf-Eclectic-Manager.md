@@ -33,34 +33,39 @@ Wichtig zur Berechnung der Ergebnisse
 *  **Datum** Spieltag im Format TT.MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
 *  Wichtig. Die Spielernamen dürfen keine (,  KOMMA) enthalten.
-
-*    <br> Deshalb die Kommas löschen, per Ersetzen Befehl , durch nichts.
+   <br> Die Kommas löschen, z.B. per _**Ersetzen**_ Befehl , durch nichts. Die Kommas beenden die Eingabe im Spielerfeld.
+   z.B. Prim, Werner wird als Prim eingelesen.
 *  Datei als csv abspeichern.
 *  Per CSV Ergebnisliste  einlesen.
 *  kontrollieren
 
 ##  Import Turnierergebnis  
 
-Import Turnierergebnis als csv-Datei
+* Neue Spieler werden automatisch eingetragen
+* Falls der Spielername bereits gespeichert ist, wird nur der neue Turniertag eingetragen
+
+* Import Turnierergebnis als csv-Datei
 
 Datum	Spieler	HCP	Nine	L1	L2	L3	L4	L5	L6	L7	L8	L9	
 
 
-Spalte für **Nine** kann enthalten.<br>
+Spalte für **Nine** kann folgende Begriffe enthalten.<br>
 1. back oder front
 2. backline oder frontline
 
 * Spalte **Spieler** 
 Dürfen keine Kommas enthalten.  b.B.  Prim,Werner   richtig:  Prim Werner
 
-
 ### ersten Neun 
 Datum;Spieler;Nine;HCP;L1;L2;L3;L4;L5;L6;L7;L8;L9;<br>
-
+***
 01.10.2026;Muster Max;front;14,1;4;4;5;4;8;3;6;2;4;<br>
 
  ### zweiten Neun   
-Datum;Spieler;Line;HCP;L10;L11;L12;L13;L14;L15;L16;L17;L18<br>
+Datum;Spieler;Line;HCP;L10;L11;L12;L13;L14;L15;L16;L17;L18 
+
+***
+
 28.10.2026;Muster Max;back;14,1;6;4;4;3;4;5;5;4;4
 
 ## Ergebnisliste einlesen ###
