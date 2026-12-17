@@ -145,13 +145,14 @@ Datum;Spielername;HCP;Line;L1;L2;L3;L4;L5;L6;L7;L8;L9;L10;L11;L12;L13;L14;L15;L1
 
 *  **Datum** Spieltag im Format TT.MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
-*  ** Wichtig** Die Spielernamen dürfen keine (,  KOMMA) enthalten.
-   <br> Die Kommas löschen, z.B. per _**Ersetzen**_ Befehl , durch nichts. Die Kommas beenden die Eingabe im Spielerfeld.
+*  **Wichtig** Die Spielernamen dürfen keine (,  KOMMA) enthalten.
+   <br> Die Kommas löschen, z.B. per _**Ersetzen**_ Befehl , durch nichts. 
+        Die Kommas beenden die Eingabe im Spielerfeld.
    z.B. Prim, Werner wird als Prim eingelesen.
-*  Datei als csv Speichern.
-*  Per CSV Ergebnisliste  einlesen.
+*  **Datei** als csv Speichern.
+*  **CSV Ergebnisliste**  einlesen.
 *  kontrollieren
-* Import Turnierergebnis  
+* **Import** Turnierergebnis  
 
 * Neue Spieler werden automatisch eingetragen
 * Falls der Spielername bereits gespeichert ist, wird nur der neue Turniertag eingetragen
