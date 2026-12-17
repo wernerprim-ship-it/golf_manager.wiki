@@ -135,24 +135,23 @@ Datum;Spielername;HCP;Line;L1;L2;L3;L4;L5;L6;L7;L8;L9;L10;L11;L12;L13;L14;L15;L1
 20.08.2026;Max Mustermann;27,8;Back;;;;;;;;;;4;3;4;6;4;4;3;5;4
 ```
 
- ### Umwandeln der PDF-Ergebnisliste 
-*  Excel öffnen
-** falls im Menüband der Eintrag _**Daten**_ fehlt , Menüband anpassen.
-*  Excel import via **Daten**
+### Umwandeln der PDF-Ergebnisliste 
+* Excel öffnen
+*  falls im Menüband der Eintrag _**Daten**_ fehlt , Menüband anpassen.
+*  Excel Import via **Daten**
 *  Nach der Übernahme die überflüssigen Spalten löschen.
 *  Neue Spalten Datum, Nine einfügen
    Die Reihenfolge der Spalten ist egal
 
 *  **Datum** Spieltag im Format TT.MM.JJJJ.  Z,B. 12.4.2026
 *  **Nine** Definiert die Löcherreihenfolge 
-*  Wichtig. Die Spielernamen dürfen keine (,  KOMMA) enthalten.
+*  ** Wichtig** Die Spielernamen dürfen keine (,  KOMMA) enthalten.
    <br> Die Kommas löschen, z.B. per _**Ersetzen**_ Befehl , durch nichts. Die Kommas beenden die Eingabe im Spielerfeld.
    z.B. Prim, Werner wird als Prim eingelesen.
-*  Datei als csv abspeichern.
+*  Datei als csv Speichern.
 *  Per CSV Ergebnisliste  einlesen.
 *  kontrollieren
-
-##  Import Turnierergebnis  
+* Import Turnierergebnis  
 
 * Neue Spieler werden automatisch eingetragen
 * Falls der Spielername bereits gespeichert ist, wird nur der neue Turniertag eingetragen
